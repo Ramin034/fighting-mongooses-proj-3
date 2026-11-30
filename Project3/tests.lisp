@@ -59,6 +59,10 @@
 (check "set-symmetric-diff" "'(1 2) '(1 2)" nil (set-symmetric-diff '(1 2) '(1 2)))
 (check "set-symmetric-diff" "'() '(1 2)" '(1 2) (set-symmetric-diff '() '(1 2)))
 
+(let ((original (list 1 2 3)))
+  (set-union original '(2 4))
+  (check "set-union (input unchanged)" "(1 2 3)" '(1 2 3) original))
+
 
 ;;; ============================================================
 ;;; BOOLEAN LOGIC (Keith)
